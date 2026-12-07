@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/lain-banner.svg" width="100%" alt="Lain in a cold, rainy blue city with a dove crossing the frame" />
+<img src="assets/lain-original.jpg" width="100%" alt="Original blue winter Lain and dove artwork" />
 
 # Rein
 
@@ -42,12 +42,6 @@ Interested in programming, game development, music and writing.
 
 <div align="center">
 <img src="assets/rave-card.svg" width="100%" alt="RAVE: SHOWTIME — synchronized video experience" />
-</div>
-
-### GITHUB
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Rein123123&show_icons=true&hide_border=true&bg_color=080d18&title_color=b8c9e5&icon_color=829bc2&text_color=cbd6e8" width="95%" alt="GitHub statistics" />
 </div>
 
 ---
