@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/rave-lain.gif" width="100%" alt="RAVE: SHOWTIME — rainy blue Lain-inspired animated banner with a rotating black-hole orbit" />
+<img src="assets/rave-lain-banner.jpg" width="100%" alt="RAVE: SHOWTIME — rainy blue Lain-inspired banner" />
 
 # REIN
 
@@ -45,6 +45,8 @@ Interested in programming, game development, music and writing.
 ### FEATURED PROJECT
 
 <img src="assets/rave-card.svg" width="100%" alt="RAVE: SHOWTIME — watch together, stay connected" />
+
+<img src="assets/black-hole.gif" width="112" alt="Animated rotating black hole" />
 
 *WATCH TOGETHER. STAY CONNECTED.*
 
