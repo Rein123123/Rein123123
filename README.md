@@ -1,83 +1,61 @@
 <div align="center">
 
-<img src="assets/lain-banner.svg" width="100%" alt="Serial Experiments Lain — The Wired" />
+<img src="assets/lain-banner.svg" width="100%" alt="Lain in a cold, rainy blue city with a dove crossing the frame" />
 
-# REIN.exe
+# Rein
 
-### SERIAL EXPERIMENTS // DIGITAL EXISTENCE
+**DEVELOPER · WRITER · CREATOR**
 
 `CONNECTED TO THE WIRED`
 
-[ ABOUT ] · [ PROJECTS ] · [ TECHNOLOGIES ]
+</div>
 
+---
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ABOUT ME
+
+I build software, explore ideas and create digital experiences.
+
+Interested in programming, game development, music and writing.
+
+</td>
+<td width="50%" valign="top">
+
+### TECH STACK
+
+<img src="https://img.shields.io/badge/C++-171d2a?style=flat-square&logo=cplusplus&logoColor=c5d4ee" />
+<img src="https://img.shields.io/badge/Lua-171d2a?style=flat-square&logo=lua&logoColor=c5d4ee" />
+<img src="https://img.shields.io/badge/JavaScript-171d2a?style=flat-square&logo=javascript&logoColor=c5d4ee" />
+<img src="https://img.shields.io/badge/Node.js-171d2a?style=flat-square&logo=nodedotjs&logoColor=c5d4ee" />
+<img src="https://img.shields.io/badge/HTML-171d2a?style=flat-square&logo=html5&logoColor=c5d4ee" />
+<img src="https://img.shields.io/badge/CSS-171d2a?style=flat-square&logo=css3&logoColor=c5d4ee" />
+
+</td>
+</tr>
+</table>
+
+### FEATURED PROJECT
+
+<div align="center">
+<img src="assets/rave-card.svg" width="100%" alt="RAVE: SHOWTIME — synchronized video experience" />
+</div>
+
+### GITHUB
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Rein123123&show_icons=true&hide_border=true&bg_color=080d18&title_color=b8c9e5&icon_color=829bc2&text_color=cbd6e8" width="95%" alt="GitHub statistics" />
 </div>
 
 ---
 
 <div align="center">
 
-*「Close the world. Open the next.」*
+`NO MATTER WHERE YOU ARE, EVERYONE IS ALWAYS CONNECTED.`
 
-</div>
-
-## 01 / PROFILE
-
-```text
-USER       : REIN
-IDENTITY   : DEVELOPER
-NETWORK    : THE WIRED
-STATUS     : CONNECTED
-REALITY    : UNCERTAIN
-```
-
-A developer exploring code, digital worlds and creative experiments.
-
-Building things quietly, somewhere between reality and the Wired.
-
-## 02 / TECHNOLOGIES
-
-<div align="center">
-
-![C++](https://img.shields.io/badge/C++-25243A?style=flat-square&logo=cplusplus&logoColor=B8B5D9)
-![Lua](https://img.shields.io/badge/Lua-25243A?style=flat-square&logo=lua&logoColor=B8B5D9)
-![JavaScript](https://img.shields.io/badge/JavaScript-25243A?style=flat-square&logo=javascript&logoColor=B8B5D9)
-![Node.js](https://img.shields.io/badge/Node.js-25243A?style=flat-square&logo=nodedotjs&logoColor=B8B5D9)
-![HTML5](https://img.shields.io/badge/HTML5-25243A?style=flat-square&logo=html5&logoColor=B8B5D9)
-![CSS3](https://img.shields.io/badge/CSS3-25243A?style=flat-square&logo=css3&logoColor=B8B5D9)
-
-</div>
-
-## 03 / EXPERIMENTS
-
-### RAVE: SHOWTIME
-
-A synchronized video-watching platform.
-
-- Real-time playback synchronization
-- Private rooms and invitations
-- Social interactions and live chat
-
-## 04 / GITHUB ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Rein123123&show_icons=true&hide_border=true&bg_color=10101A&title_color=B8B5D9&icon_color=8888BB&text_color=C8C7D8" width="95%" alt="GitHub statistics" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rein123123&layout=compact&hide_border=true&bg_color=10101A&title_color=B8B5D9&text_color=C8C7D8" width="75%" alt="Most used languages" />
-
-</div>
-
----
-
-<div align="center">
-
-```text
-NO MATTER WHERE YOU ARE
-EVERYONE IS ALWAYS CONNECTED.
-```
-
-`END OF TRANSMISSION`
-
-レイン // THE WIRED
+**THE WIRED / REIN**
 
 </div>
