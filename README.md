@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/lain-banner.jpg" width="100%" alt="Serial Experiments Lain — The Wired" />
+<img src="assets/lain-banner.svg" width="100%" alt="Serial Experiments Lain — The Wired" />
 
 # REIN.exe
 
