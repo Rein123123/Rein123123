@@ -2,9 +2,7 @@
 
 <img src="assets/lain-original.jpg" width="100%" alt="Lain — blue winter atmosphere" />
 
-# REIN
-
-**DEVELOPER · WRITER · CREATOR**
+<img src="assets/identity-panel.svg" width="100%" alt="Rein — developer, writer, creator" />
 
 </div>
 
@@ -15,11 +13,9 @@
 
 <div align="center">
 
-## RAVE: SHOWTIME
+<img src="assets/rave-title-panel.svg" width="100%" alt="RAVE: SHOWTIME — Watch together, stay connected" />
 
 <img src="assets/rave-lain.gif" width="100%" alt="RAVE: SHOWTIME — animated Lain artwork and black hole" />
-
-*WATCH TOGETHER. STAY CONNECTED.*
 
 </div>
 
