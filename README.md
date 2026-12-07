@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/lain-original.jpg" width="100%" alt="Original blue winter Lain and dove artwork" />
+<img src="assets/lain-original.jpg" width="100%" alt="Lain in the blue winter rain" />
 
 # REIN
 
@@ -30,9 +30,11 @@ Interested in programming, game development, music and writing.
 <img src="https://img.shields.io/badge/C%2B%2B-111827?style=flat-square&logo=cplusplus&logoColor=c5d4ee" />
 <img src="https://img.shields.io/badge/Lua-111827?style=flat-square&logo=lua&logoColor=c5d4ee" />
 <img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=c5d4ee" />
+<img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=c5d4ee" />
 <img src="https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=c5d4ee" />
 <img src="https://img.shields.io/badge/HTML-111827?style=flat-square&logo=html5&logoColor=c5d4ee" />
 <img src="https://img.shields.io/badge/CSS-111827?style=flat-square&logo=css3&logoColor=c5d4ee" />
+<img src="https://img.shields.io/badge/SQL-111827?style=flat-square&logo=postgresql&logoColor=c5d4ee" />
 
 </td>
 </tr>
@@ -44,7 +46,7 @@ Interested in programming, game development, music and writing.
 
 ### FEATURED PROJECT
 
-<img src="assets/rave-card.svg" width="100%" alt="RAVE: SHOWTIME — watch together, stay connected" />
+<img src="assets/rave-lain.gif" width="100%" alt="RAVE: SHOWTIME — animated black hole and Lain-inspired artwork" />
 
 *WATCH TOGETHER. STAY CONNECTED.*
 
@@ -54,15 +56,17 @@ Interested in programming, game development, music and writing.
 
 <div align="center">
 
-### LANGUAGE DISTRIBUTION
+### USED LANGUAGES
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rein123123&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=9fb6ff&text_color=cbd5f5&bg_color=00000000" alt="Most used programming languages" />
+<img src="assets/language-distribution.svg" width="100%" alt="Rave source language distribution" />
 
-<sub>Percentages are calculated from GitHub repositories visible to the stats service. Private repositories may not be included.</sub>
+<sub>Calculated from tracked source-file sizes in the private Rave-Showtime repository snapshot: TypeScript/TSX, CSS, SQL, Prisma and HTML. Percentages are byte shares, not GitHub Linguist's repository-wide language metric. Total measured: 241,207 bytes.</sub>
 
-### GITHUB SIGNAL
+### CURRENT SIGNAL
 
-<img src="https://github-readme-stats.vercel.app/api?username=Rein123123&show_icons=true&hide_border=true&theme=transparent&title_color=9fb6ff&icon_color=9fb6ff&text_color=cbd5f5&bg_color=00000000" alt="GitHub statistics" />
+<code>RAVE SYSTEM / ONLINE</code>
+
+<code>WIRED CONNECTION / ESTABLISHED</code>
 
 </div>
 
